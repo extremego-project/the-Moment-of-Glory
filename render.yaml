@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: moment-of-glory
+    runtime: static
+    buildCommand: echo "Static website - no build step required"
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: true
